@@ -1,0 +1,366 @@
+{
+  "nodes": [
+    {
+      "id": "page-element-0",
+      "type": "image",
+      "role": "HERO_IMAGE",
+      "position": {
+        "x": 160.43636363636352,
+        "y": 80.53333000000003
+      },
+      "size": {
+        "width": 479.1272727272727,
+        "height": 480
+      },
+      "layerIndex": 0,
+      "rotation": 0,
+      "opacity": 1,
+      "rawData": {
+        "id": "page-element-0",
+        "type": "image",
+        "position": {
+          "x": 160.43636363636352,
+          "y": 80.53333000000003
+        },
+        "width": 479.1272727272727,
+        "height": 480,
+        "rotation": 0,
+        "opacity": 1,
+        "layerIndex": 0,
+        "locked": false,
+        "image": {
+          "imageUrl": "https://media.canva.com/v2/image-resize/format:PNG/height:1022/quality:100/uri:ifs%3A%2F%2FM%2F7cbf4dba-5351-490a-94b8-e04593d3c387/watermark:F/width:1020?csig=AAAAAAAAAAAAAAAAAAAAAB-OqAR0-wZlMu1w_2NNFtT8Ljhtb_ycifgRDCW5zYLM&exp=1779842977&osig=AAAAAAAAAAAAAAAAAAAAALFnShAUog3b3J6E4zD4UhBtNNDgoROvidjOCTG86Sql&signer=media-rpc&x-canva-quality=screen_3x",
+          "imageRef": "MAHKyNJ3EyE:1",
+          "dimensions": {
+            "width": 479.1272727272727,
+            "height": 480
+          }
+        }
+      }
+    },
+    {
+      "id": "page-element-1",
+      "type": "image",
+      "role": "UNKNOWN",
+      "position": {
+        "x": -57.580095141040374,
+        "y": -62.910262761784
+      },
+      "size": {
+        "width": 203.63737381008383,
+        "height": 204.0082979882443
+      },
+      "layerIndex": 1,
+      "rotation": 0,
+      "opacity": 1,
+      "rawData": {
+        "id": "page-element-1",
+        "type": "image",
+        "position": {
+          "x": -57.580095141040374,
+          "y": -62.910262761784
+        },
+        "width": 203.63737381008383,
+        "height": 204.0082979882443,
+        "rotation": 0,
+        "opacity": 1,
+        "layerIndex": 1,
+        "locked": false,
+        "image": {
+          "imageUrl": "https://media-public.canva.com/4UFLI/MADtw_4UFLI/1/s3-1.svg",
+          "imageRef": "MADtw_4UFLI:1",
+          "dimensions": {
+            "width": 203.63737381008383,
+            "height": 204.0082979882443
+          }
+        }
+      }
+    },
+    {
+      "id": "page-element-2",
+      "type": "text",
+      "role": "MAIN_HEADING",
+      "position": {
+        "x": 320.6687469482422,
+        "y": 114.3940402332808
+      },
+      "size": {
+        "width": 158.66250610351562,
+        "height": 76.2
+      },
+      "layerIndex": 2,
+      "rotation": 0,
+      "opacity": 1,
+      "rawData": {
+        "id": "page-element-2",
+        "type": "text",
+        "position": {
+          "x": 320.6687469482422,
+          "y": 114.3940402332808
+        },
+        "width": 158.66250610351562,
+        "height": 76.2,
+        "rotation": 0,
+        "opacity": 1,
+        "layerIndex": 2,
+        "locked": false,
+        "text": {
+          "content": "naira",
+          "fontFamily": "YAFdJjTk5UU:0",
+          "fontSize": 64,
+          "fontWeight": "bold",
+          "alignment": "center",
+          "color": "#000000"
+        }
+      }
+    },
+    {
+      "id": "page-element-3",
+      "type": "text",
+      "role": "SUBTITLE",
+      "position": {
+        "x": 188.0124969482422,
+        "y": 519.46667
+      },
+      "size": {
+        "width": 423.9750061035156,
+        "height": 41.06666
+      },
+      "layerIndex": 3,
+      "rotation": 0,
+      "opacity": 1,
+      "rawData": {
+        "id": "page-element-3",
+        "type": "text",
+        "position": {
+          "x": 188.0124969482422,
+          "y": 519.46667
+        },
+        "width": 423.9750061035156,
+        "height": 41.06666,
+        "rotation": 0,
+        "opacity": 1,
+        "layerIndex": 3,
+        "locked": false,
+        "text": {
+          "content": "thanks for contributions",
+          "fontFamily": "YAFdJjTk5UU:0",
+          "fontSize": 34.6667,
+          "fontWeight": "bold",
+          "alignment": "center",
+          "color": "#000000"
+        }
+      }
+    },
+    {
+      "id": "page-element-4",
+      "type": "image",
+      "role": "UNKNOWN",
+      "position": {
+        "x": 653.5636363636365,
+        "y": -62.910262761784
+      },
+      "size": {
+        "width": 203.63737381008383,
+        "height": 204.0082979882443
+      },
+      "layerIndex": 4,
+      "rotation": 0,
+      "opacity": 1,
+      "rawData": {
+        "id": "page-element-4",
+        "type": "image",
+        "position": {
+          "x": 653.5636363636365,
+          "y": -62.910262761784
+        },
+        "width": 203.63737381008383,
+        "height": 204.0082979882443,
+        "rotation": 0,
+        "opacity": 1,
+        "layerIndex": 4,
+        "locked": false,
+        "image": {
+          "imageUrl": "https://media-public.canva.com/4UFLI/MADtw_4UFLI/1/s3-1.svg",
+          "imageRef": "MADtw_4UFLI:1",
+          "dimensions": {
+            "width": 203.63737381008383,
+            "height": 204.0082979882443
+          }
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "page-element-0",
+      "target": "page-element-1",
+      "relation": "RIGHT_OF"
+    },
+    {
+      "source": "page-element-0",
+      "target": "page-element-2",
+      "relation": "OVERLAPS"
+    },
+    {
+      "source": "page-element-0",
+      "target": "page-element-2",
+      "relation": "ALIGNED_X"
+    },
+    {
+      "source": "page-element-0",
+      "target": "page-element-3",
+      "relation": "OVERLAPS"
+    },
+    {
+      "source": "page-element-0",
+      "target": "page-element-3",
+      "relation": "ALIGNED_X"
+    },
+    {
+      "source": "page-element-0",
+      "target": "page-element-3",
+      "relation": "ALIGNED_Y"
+    },
+    {
+      "source": "page-element-0",
+      "target": "page-element-4",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-1",
+      "target": "page-element-0",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-1",
+      "target": "page-element-2",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-1",
+      "target": "page-element-3",
+      "relation": "ABOVE"
+    },
+    {
+      "source": "page-element-1",
+      "target": "page-element-3",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-1",
+      "target": "page-element-4",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-1",
+      "target": "page-element-4",
+      "relation": "ALIGNED_Y"
+    },
+    {
+      "source": "page-element-2",
+      "target": "page-element-0",
+      "relation": "OVERLAPS"
+    },
+    {
+      "source": "page-element-2",
+      "target": "page-element-0",
+      "relation": "ALIGNED_X"
+    },
+    {
+      "source": "page-element-2",
+      "target": "page-element-1",
+      "relation": "RIGHT_OF"
+    },
+    {
+      "source": "page-element-2",
+      "target": "page-element-3",
+      "relation": "ABOVE"
+    },
+    {
+      "source": "page-element-2",
+      "target": "page-element-3",
+      "relation": "ALIGNED_X"
+    },
+    {
+      "source": "page-element-2",
+      "target": "page-element-4",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-0",
+      "relation": "OVERLAPS"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-0",
+      "relation": "ALIGNED_X"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-0",
+      "relation": "ALIGNED_Y"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-1",
+      "relation": "BELOW"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-1",
+      "relation": "RIGHT_OF"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-2",
+      "relation": "BELOW"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-2",
+      "relation": "ALIGNED_X"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-4",
+      "relation": "BELOW"
+    },
+    {
+      "source": "page-element-3",
+      "target": "page-element-4",
+      "relation": "LEFT_OF"
+    },
+    {
+      "source": "page-element-4",
+      "target": "page-element-0",
+      "relation": "RIGHT_OF"
+    },
+    {
+      "source": "page-element-4",
+      "target": "page-element-1",
+      "relation": "RIGHT_OF"
+    },
+    {
+      "source": "page-element-4",
+      "target": "page-element-1",
+      "relation": "ALIGNED_Y"
+    },
+    {
+      "source": "page-element-4",
+      "target": "page-element-2",
+      "relation": "RIGHT_OF"
+    },
+    {
+      "source": "page-element-4",
+      "target": "page-element-3",
+      "relation": "ABOVE"
+    },
+    {
+      "source": "page-element-4",
+      "target": "page-element-3",
+      "relation": "RIGHT_OF"
+    }
+  ]
+}

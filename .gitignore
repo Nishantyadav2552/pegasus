@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.idea
+.ssl
+*.log*
+**/*/db.json
+data/design-data.json
+dist
+node_modules
